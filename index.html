@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>apoloffz</title>
+<style>
+    body {
+        background: #000;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: white;
+    }
+
+    .container {
+        width: 330px;
+        background: #121220;
+        border-radius: 20px;
+        padding: 20px;
+        border: 2px solid #ff00c8;
+        box-shadow: 0 0 25px #ff00c8;
+    }
+
+    h2 {
+        text-align: center;
+        color: #ff00c8;
+        margin-bottom: 20px;
+        font-size: 22px;
+        text-shadow: 0 0 15px #ff00c8;
+    }
+
+    .option {
+        background: #1b1b2e;
+        padding: 12px;
+        border-radius: 12px;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid #252538;
+    }
+
+    .check {
+        width: 18px;
+        height: 18px;
+        border: 2px solid #ff00c8;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: .2s;
+    }
+
+    .check.active {
+        background: #ff00c8;
+        box-shadow: 0 0 10px #ff00c8;
+    }
+
+    .slider-box {
+        margin-top: 15px;
+        background: #1b1b2e;
+        padding: 12px;
+        border-radius: 12px;
+        border: 1px solid #26263a;
+    }
+
+    .slider {
+        width: 100%;
+    }
+
+    .inject {
+        margin-top: 20px;
+        width: 100%;
+        padding: 12px;
+        background: linear-gradient(90deg, #ff003c, #ff00c8);
+        border-radius: 12px;
+        border: none;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 0 15px #ff00c8;
+        transition: 0.2s;
+    }
+
+    .inject:hover {
+        transform: scale(1.05);
+    }
+
+    select {
+        width: 100%;
+        margin-top: 10px;
+        padding: 12px;
+        background: #1b1b2e;
+        border-radius: 12px;
+        border: 1px solid #26263a;
+        color: white;
+        font-size: 15px;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>apoloffz</h2>
+
+    <div class="option">
+        Assistente de mira
+        <div class="check" onclick="toggle(this)"></div>
+    </div>
+
+    <div class="option">
+        Alto FPS
+        <div class="check" onclick="toggle(this)"></div>
+    </div>
+
+    <div class="option">
+        Aumentar precisão
+        <div class="check" onclick="toggle(this)"></div>
+    </div>
+
+    <div class="option">
+        Ignorar derrubados
+        <div class="check" onclick="toggle(this)"></div>
+    </div>
+
+    <div class="slider-box">
+        <label>FOV: <span id="fovValue">100</span></label>
+        <input type="range" min="0" max="300" value="100" class="slider" oninput="document.getElementById('fovValue').innerHTML=this.value">
+    </div>
+
+    <select>
+        <option>Pescoço</option>
+        <option>Peito</option>
+        <option>Cabeça</option>
+    </select>
+
+    <button class="inject" onclick="openFF()">
+        Injetar
+    </button>
+
+</div>
+
+<script>
+function toggle(el) {
+    el.classList.toggle("active");
+}
+
+function openFF() {
+    // Abre o Free Fire pela URL oficial — totalmente seguro e apenas visual
+    window.location.href = "https://ff.garena.com";
+}
+</script>
+
+</body>
+</html>
